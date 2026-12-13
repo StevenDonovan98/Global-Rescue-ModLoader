@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="de">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><link rel="icon" href="assets/Community-ModLoader.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Global Rescue Mod-Loader · Einsatzstaffel</title>
-<meta name="description" content="Die RTH-Mod für Global Rescue im Hauptmenü installieren und verwalten. Inoffizieller Mod-Loader für Windows x64.">
+<title>Inoffizieller Mod-Loader für Global Rescue</title>
+<meta name="description" content="Die Helikopter-Mod für Global Rescue im Hauptmenü installieren und verwalten. Inoffizieller Mod-Loader für Windows x64.">
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:dark;--yellow:#ffce42;--soft:#b6c6d9;--line:#283b51}
@@ -16,7 +16,7 @@ header,nav,.brand,.links,footer,.lang{display:flex;align-items:center}
 header,footer{justify-content:space-between;gap:16px;flex-wrap:wrap}
 header{padding:24px 0;border-bottom:1px solid var(--line)}
 .brand{font-size:15px;letter-spacing:.13em;font-weight:800;gap:12px}
-.brand svg{height:34px;width:34px;color:var(--yellow)}
+.brand img{height:34px;width:34px;color:var(--yellow)}
 nav{gap:28px;font-size:15px;font-weight:600}nav a{text-decoration:none}
 .lang{border:1px solid #40536a;border-radius:8px;overflow:hidden;padding:3px}
 .lang button{border:0;border-radius:5px;font-weight:700;font-size:13px;background:transparent;padding:5px 11px}
@@ -51,13 +51,13 @@ li:before{content:counter(step,decimal-leading-zero);font:700 16px/1.8 ui-monosp
 aside{background:#12243a;padding:25px 32px;border-radius:14px;margin-bottom:45px}
 aside p{font-size:16px}aside a,.guide a.link{color:var(--yellow)}
 footer{border-top:1px solid var(--line);padding:24px 0 36px}
-@media(max-width:850px){header{padding:15px 0}nav{gap:12px}nav>a{display:none}.brand{font-size:13px;gap:7px}.brand svg{width:27px}.hero,.guide{grid-template-columns:1fr;padding:36px 0;gap:30px;min-height:auto}.guide>div{grid-row:1}.lead{max-width:580px}.links{margin-top:22px}.art{border-radius:13px}aside{padding:20px}h1{font-size:clamp(47px,11vw,74px)}.lang button{padding:4px 8px}}
+@media(max-width:850px){header{padding:15px 0}nav{gap:12px}nav>a{display:none}.brand{font-size:13px;gap:7px}.brand img{width:27px}.hero,.guide{grid-template-columns:1fr;padding:36px 0;gap:30px;min-height:auto}.guide>div{grid-row:1}.lead{max-width:580px}.links{margin-top:22px}.art{border-radius:13px}aside{padding:20px}h1{font-size:clamp(47px,11vw,74px)}.lang button{padding:4px 8px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-<div class="brand"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3"><circle cx="20" cy="20" r="18"/><path d="M13 10v20m14-20v20M13 20h14"/></svg>EINSATZSTAFFEL</div>
+<div class="brand"><img src="assets/Community-ModLoader.png" width="34" height="34" alt=""><span lang="de">INOFFIZIELL</span><span lang="en">UNOFFICIAL</span></div>
 <nav><a href="#install"><span lang="de">Anleitung</span><span lang="en">Installation</span></a><a href="https://github.com/StevenDonovan98/Global-Rescue-ModLoader">GitHub ↗</a>
 <div class="lang" role="group" aria-label="Sprache / Language"><button data-lang="de" aria-pressed="true">DE</button><button data-lang="en" aria-pressed="false">EN</button></div></nav>
 </header>
@@ -66,10 +66,11 @@ footer{border-top:1px solid var(--line);padding:24px 0 36px}
 <div>
 <div class="eyebrow">Global Rescue &nbsp; / &nbsp; v2.0.0</div>
 <h1>Ingame<br>Mod-Loader</h1>
-<p class="lead" lang="de">Installiere die <strong>RTH-Mod 1.9.5</strong> direkt im Hauptmenü. Schalte die Flugsteuerung, Landeplätze und Forschung für vier Hubschrauber frei.</p>
-<p class="lead" lang="en">Install the <strong>RTH 1.9.5</strong> plugin from the main menu. Add flight controls, helipads and research for four helicopters.</p>
-<div class="links"><a class="cta" data-local="Einsatzstaffel-Ingame-ModLoader-2.0.0.zip" href="https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/download/loader-v2.0.0/Einsatzstaffel-Ingame-ModLoader-2.0.0.zip"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span lang="de">Für Windows laden</span><span lang="en">Download for Windows</span></a><a href="#install"><span lang="de">Installation ↓</span><span lang="en">Setup guide ↓</span></a></div>
-<div class="meta">Windows x64 &nbsp;·&nbsp; Steam 27320811 &nbsp;·&nbsp; BepInEx 5.4.23.6</div>
+<p class="lead" lang="de">Installiere die <strong>Mod „Einsatzstaffel - Helikopter“ 1.9.5</strong> direkt im Hauptmenü. Schalte die Flugsteuerung, Landeplätze und Forschung für vier Hubschrauber frei.</p>
+<p class="lead" lang="en">Install the <strong>Einsatzstaffel - Helikopter 1.9.5</strong> plugin from the main menu. Add flight controls, helipads and research for four helicopters.</p>
+<div class="links"><a class="cta" data-local="GR-ModLoader-Inoffiziell-Setup.exe" href="https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/download/loader-v2.0.0/GR-ModLoader-Inoffiziell-Setup.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span lang="de">Windows-Setup laden</span><span lang="en">Get Windows setup</span></a><a href="#install"><span lang="de">Anleitung ↓</span><span lang="en">Guide ↓</span></a></div>
+<p class="meta"><span lang="de"><strong>BepInEx 5 wird benötigt und ist im Setup enthalten.</strong><br>Das Setup richtet Version 5.4.23.6 für dich ein.</span><span lang="en"><strong>BepInEx 5 is required and included in setup.</strong><br>Setup configures version 5.4.23.6 for you.</span></p>
+<div class="meta" style="margin-top:12px">Windows x64 · Steam 27320811 · <a data-local="GR-ModLoader-Inoffiziell-2.0.0.zip" href="https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/download/loader-v2.0.0/GR-ModLoader-Inoffiziell-2.0.0.zip"><span lang="de">Manuelle ZIP</span><span lang="en">Manual ZIP</span></a></div>
 </div>
 <div class="art"><img src="assets/einsatzstaffel-v2.png" alt="Global Rescue – RTH, Polizei, SEK" width="1254" height="1254"></div>
 </section>
@@ -78,7 +79,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 36px}
 <figcaption><span lang="de">Beispielansicht</span><span lang="en">Example view</span></figcaption>
 <h3>Mod-Loader 2.0.0</h3>
 <div class="sample"><span><strong>BepInEx</strong> <small>5.4.23.6</small></span><span class="ok"><span lang="de">Korrekt installiert und aktiv</span><span lang="en">Installed correctly and active</span></span></div>
-<div class="sample"><span><strong>RTH – <span lang="de">Helikopter</span><span lang="en">Helicopters</span></strong> <small>1.9.5</small></span><span class="ok"><span lang="de">Aktiv</span><span lang="en">Active</span></span></div>
+<div class="sample"><span><strong>Einsatzstaffel - Helikopter</strong> <small>1.9.5</small></span><span class="ok"><span lang="de">Aktiv</span><span lang="en">Active</span></span></div>
 <p lang="de">So sieht der Status nach erfolgreicher Installation aus. Den Status deines Spiels findest du im Hauptmenü unter „Mod-Loader“.</p>
 <p lang="en">These are sample values after installation. Check your own status under Mod-Loader in the main menu.</p>
 </figure>
@@ -86,18 +87,20 @@ footer{border-top:1px solid var(--line);padding:24px 0 36px}
 <div class="eyebrow"><span lang="de">Erste Schritte</span><span lang="en">Getting started</span></div>
 <div lang="de"><h2>So startest du</h2>
 <ol><li><span><strong>Spiel schließen.</strong> Sichere den gesamten Ordner „Saves“ an einem anderen Ort.</span></li>
-<li><span><strong>ZIP entpacken.</strong> Bei einer Erstinstallation gehört der Inhalt neben GR.exe. Nutzt du bereits BepInEx, behalte deine Konfiguration und folge der Anleitung im Paket.</span></li>
-<li><span><strong>Mod-Loader öffnen.</strong> Wähle im Hauptmenü oben rechts „Mod-Loader“ und installiere „RTH – Helikopter“. Starte das Spiel danach neu.</span></li></ol>
+<li><span><strong>Setup starten.</strong> Prüfe den erkannten Steam-Ordner. Wähle bei Bedarf den Ordner mit GR.exe.</span></li>
+<li><span><strong>Installieren oder reparieren.</strong> Das Setup sichert ersetzte Dateien und richtet BepInEx und den Mod-Loader ein. Auf Wunsch erstellt es eine Desktop-Verknüpfung.</span></li>
+<li><span><strong>Mod-Loader öffnen.</strong> Wähle im Hauptmenü oben rechts „Mod-Loader“ und prüfe den BepInEx-Status. Installiere „Einsatzstaffel - Helikopter“. Starte das Spiel danach neu.</span></li></ol>
 <a class="link" href="assets/Anleitung.txt">Vollständige Anleitung öffnen</a></div>
 <div lang="en"><h2>How to install</h2>
 <ol><li><span><strong>Quit the game.</strong> Keep a separate copy of the entire Saves folder.</span></li>
-<li><span><strong>Extract the ZIP.</strong> For a clean installation, place the contents beside GR.exe. Already using BepInEx? Keep your settings and follow the instructions in the package.</span></li>
-<li><span><strong>Open Mod-Loader.</strong> In the top right of the main menu, select Mod-Loader and install RTH – Helicopters. Restart the game.</span></li></ol>
+<li><span><strong>Run setup.</strong> Check the detected Steam folder or browse to the folder containing GR.exe.</span></li>
+<li><span><strong>Install or repair.</strong> Setup backs up replaced files and configures BepInEx and the mod loader. You can also create a desktop shortcut.</span></li>
+<li><span><strong>Open Mod-Loader.</strong> In the top right of the main menu, select Mod-Loader, check the BepInEx status and install Einsatzstaffel - Helikopter. Restart the game.</span></li></ol>
 <a class="link" href="assets/Anleitung.txt">Read the full instructions</a></div>
 </div>
 </section>
-<aside><p lang="de"><strong>Fahrzeugmodelle im Steam Workshop</strong><br>Das Flugmodul ist im Paket enthalten. Abonniere die gewünschten Modelle separat und aktiviere sie unter „Modding“.</p>
-<p lang="en"><strong>Aircraft on Steam Workshop</strong><br>The flight plugin is included. Subscribe to individual models separately and enable them in Modding.</p>
+<aside><p lang="de"><strong>Einsatzstaffel · Fahrzeugmodelle im Steam Workshop</strong><br>Das Flugmodul ist im Paket enthalten. Abonniere die gewünschten Modelle separat und aktiviere sie unter „Modding“.</p>
+<p lang="en"><strong>Einsatzstaffel · Aircraft on Steam Workshop</strong><br>The flight plugin is included. Subscribe to individual models separately and enable them in Modding.</p>
 <div class="links"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3854991572"><span lang="de">Rettungshelikopter</span><span lang="en">Rescue helicopter</span></a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3855003404"><span lang="de">Polizeihelikopter</span><span lang="en">Police helicopter</span></a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3855003503"><span lang="de">SEK-Helikopter</span><span lang="en">SWAT helicopter</span></a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3855003585"><span lang="de">SEK-Transporthelikopter</span><span lang="en">SWAT transport</span></a></div></aside>
 </main>
 <footer><span lang="de">Inoffizielles Community-Projekt · Dateien ohne digitale Signatur</span><span lang="en">Unofficial community project · Unsigned files</span><a data-local="SHA256.txt" href="https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/download/loader-v2.0.0/SHA256.txt">SHA-256</a></footer>

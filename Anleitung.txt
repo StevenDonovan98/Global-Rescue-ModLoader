@@ -1,7 +1,12 @@
-Einsatzstaffel Ingame Mod-Loader 2.0.0 | Global Rescue
+Inoffizieller Mod-Loader für Global Rescue 2.0.0 | Unofficial community project
 Windows x64 · Steam-Build 27320811 · BepInEx 5.4.23.6
 
 DEUTSCH
+
+Inoffizielles Community-Projekt. BepInEx 5 wird benötigt und ist bereits enthalten.
+Beende Global Rescue und sichere deine Spielstände. Starte GR-ModLoader-Inoffiziell-Setup.exe und prüfe den erkannten Steam-Ordner. Wähle bei Bedarf den Ordner mit GR.exe. Klicke auf „Installieren“ oder „Reparieren“. Der Assistent sichert ersetzte Dateien unter %LOCALAPPDATA%\GR-Community-ModLoader\Backups und prüft die Installation. Anschließend startest du das Spiel über Steam. Eine zusätzliche ZIP-Installation entfällt. Auf Wunsch erstellt das Setup eine Desktop-Verknüpfung mit einem Puzzleteil. Sie sichert Spielstände und startet Global Rescue über Steam. Den Mod-Loader öffnest du im Hauptmenü.
+
+Die folgenden manuellen Schritte gelten für die alternative ZIP.
 
 Erste Installation und Wechsel von 1.x
 
@@ -29,7 +34,7 @@ Mod-Verwaltung
 
 Im Mod-Loader siehst du die Version, Änderungen und die benötigten Fahrzeuge. Bestätige die gewünschte Aktion. Du kannst einen Auftrag bis zum Beenden zurücknehmen. Beende das Spiel vollständig und starte es erneut. Kontrolliere danach den Status.
 
-Enthalten ist die RTH-Mod 1.9.5. Sie funktioniert auch offline und ergänzt Flugsteuerung, Forschung und Landeplätze für die vier Hubschrauber.
+Enthalten ist die Mod „Einsatzstaffel - Helikopter“ 1.9.5. Sie funktioniert auch offline und ergänzt Flugsteuerung, Forschung und Landeplätze für die vier Hubschrauber.
 
 Der Loader verwaltet die Gameplay-DLLs. Fahrzeuge und Skins installierst du lokal oder aus dem Workshop. Aktiviere die Modelle unter „Modding“. Vermeide doppelte Installationen. Für die animierten Helikoptertüren brauchst du die Fahrzeugmodelle 1.9.5. Probiere neue Mods zuerst mit einem neuen Spielstand aus.
 
@@ -58,7 +63,9 @@ Um den Loader zu entfernen, nimm offene Aufträge zurück und stelle zuerst den 
 
 ENGLISH
 
-The only included gameplay plugin is the RTH helicopter module 1.9.5. It is also available offline.
+Unofficial community project. BepInEx 5 is required and included. Close Global Rescue, back up your saves, run GR-ModLoader-Inoffiziell-Setup.exe and check the detected Steam folder. If necessary, select the folder containing GR.exe. Click Install or Repair. The assistant backs up replaced files under %LOCALAPPDATA%\GR-Community-ModLoader\Backups and verifies the installation. Launch the game through Steam. The manual ZIP is an alternative. The optional desktop shortcut with the puzzle icon backs up saves and launches Global Rescue through Steam. Open the mod loader in the main menu.
+
+The only included gameplay plugin is the module “Einsatzstaffel - Helikopter” 1.9.5. It is also available offline.
 
 Close the game and keep a separate copy of the Saves folder shown above. For a clean installation extract the package next to GR.exe. For an existing BepInEx 5 or 1.x loader installation, keep your runtime and configuration. Copy both loader DLLs, the save guard if missing and both utilities listed above. Check the three Preloader.Entrypoint values.
 
