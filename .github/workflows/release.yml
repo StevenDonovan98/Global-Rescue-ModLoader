@@ -1,0 +1,27 @@
+name: Mod-Loader veröffentlichen
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/Loader-Release.zip']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: loader-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'StevenDonovan98/Global-Rescue-ModLoader' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Paket prüfen, Release bereitstellen und Website aktualisieren
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/workflows/publish.py
