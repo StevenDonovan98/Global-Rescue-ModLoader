@@ -1,4 +1,4 @@
-Inoffizieller Mod-Loader für Global Rescue 2.0.0 | Unofficial community project
+Inoffizieller Mod-Loader für Global Rescue 2.0.1 | Unofficial community project
 Windows x64 · Steam-Build 27320811 · BepInEx 5.4.23.6
 
 DEUTSCH
@@ -32,7 +32,7 @@ Mod-Verwaltung
 
 Öffne im Hauptmenü oben rechts „Mod-Loader“. Die obere Zeile zeigt, welche BepInEx-Version geladen wurde und ob die geprüften Dateien und Starteinstellungen passen. Bei fehlendem Menü prüft Einsatzstaffel-BepInEx-Check.exe die Installation auch ohne Spielstart.
 
-Im Mod-Loader siehst du die Version, Änderungen und die benötigten Fahrzeuge. Bestätige die gewünschte Aktion. Du kannst einen Auftrag bis zum Beenden zurücknehmen. Beende das Spiel vollständig und starte es erneut. Kontrolliere danach den Status.
+Im Mod-Loader siehst du die Version, Änderungen und die benötigten Fahrzeuge. Klicke einmal auf „Installieren“. Sobald „Vorgemerkt“ erscheint, ist die Mod für den nächsten Spielstart eingeplant. Bei anderen Aktionen folgst du der Rückfrage. Du kannst einen Auftrag bis zum Beenden zurücknehmen. Beende das Spiel vollständig und starte es erneut. Kontrolliere danach den Status.
 
 Enthalten ist die Mod „Einsatzstaffel - Helikopter“ 1.9.5. Sie funktioniert auch offline und ergänzt Flugsteuerung, Forschung und Landeplätze für die vier Hubschrauber.
 
@@ -69,7 +69,7 @@ The only included gameplay plugin is the module “Einsatzstaffel - Helikopter�
 
 Close the game and keep a separate copy of the Saves folder shown above. For a clean installation extract the package next to GR.exe. For an existing BepInEx 5 or 1.x loader installation, keep your runtime and configuration. Copy both loader DLLs, the save guard if missing and both utilities listed above. Check the three Preloader.Entrypoint values.
 
-Open Mod-Loader at the top right of the main menu. The top line shows BepInEx status. If the button is missing, run Einsatzstaffel-BepInEx-Check.exe. Select a module, confirm the action, quit and restart. You can cancel a pending request before quitting. Enable local or Workshop vehicles separately in Modding. Avoid duplicates. Test new mods in a fresh save.
+Open Mod-Loader at the top right of the main menu. The top line shows BepInEx status. If the button is missing, run Einsatzstaffel-BepInEx-Check.exe. Click Install once. When the status changes to Pending, quit and restart the game. Other actions still ask for confirmation. You can cancel a pending request before quitting. Enable local or Workshop vehicles separately in Modding. Avoid duplicates. Test new mods in a fresh save.
 
 The loader checks GitHub over HTTPS at launch. Check for updates repeats the request. The last valid catalog or bundled selection works offline. Uncached downloads require internet. Packages are checked against SHA-256 hashes from the same repository. They are not digitally signed. Only install updates if you trust the repository. Unsupported builds block new installations and updates.
 
