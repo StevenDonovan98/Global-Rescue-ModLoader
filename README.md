@@ -24,10 +24,10 @@ Die Helikopter gehören zur Kollektion **Einsatzstaffel**. Installiere jedes Mod
 
 | Hubschrauber / Aircraft | Lackierung / Livery |
 |---|---|
-| [Rettungshelikopter · Air rescue](https://steamcommunity.com/sharedfiles/filedetails/?id=3854991572) | [DRF Luftrettung](https://steamcommunity.com/sharedfiles/filedetails/?id=3855014498) |
-| [Polizeihelikopter · Police](https://steamcommunity.com/sharedfiles/filedetails/?id=3855003404) | Original |
-| [SEK-Helikopter · SWAT](https://steamcommunity.com/sharedfiles/filedetails/?id=3855003503) | [Bundespolizei](https://steamcommunity.com/sharedfiles/filedetails/?id=3855014716) |
-| [SEK-Transporthelikopter · SWAT transport](https://steamcommunity.com/sharedfiles/filedetails/?id=3855003585) | Original |
+| [Rettungshelikopter · Air rescue](https://steamcommunity.com/sharedfiles/filedetails/?id=3855177583) | [DRF Luftrettung](https://steamcommunity.com/sharedfiles/filedetails/?id=3855178100) |
+| [Polizeihelikopter · Police](https://steamcommunity.com/sharedfiles/filedetails/?id=3855177768) | Original |
+| [SEK-Helikopter · SWAT](https://steamcommunity.com/sharedfiles/filedetails/?id=3855177972) | [Bundespolizei](https://steamcommunity.com/sharedfiles/filedetails/?id=3855178542) |
+| [SEK-Transporthelikopter · SWAT transport](https://steamcommunity.com/sharedfiles/filedetails/?id=3855177851) | Original |
 
 ## Updates und Sicherungen
 
