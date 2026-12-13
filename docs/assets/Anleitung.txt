@@ -1,0 +1,71 @@
+Einsatzstaffel Ingame Mod-Loader 2.0.0 | Global Rescue
+Windows x64 · Steam-Build 27320811 · BepInEx 5.4.23.6
+
+DEUTSCH
+
+Erste Installation und Wechsel von 1.x
+
+Beende das Spiel. Sichere deinen gesamten Saves-Ordner zusätzlich an einem anderen Ort.
+%USERPROFILE%\AppData\LocalLow\PeDePe GbR\Global Rescue\Saves
+
+Ohne BepInEx entpackst du das Paket in den Spielordner. winhttp.dll und doorstop_config.ini gehören neben GR.exe. Liegen dort bereits gleichnamige Dateien, prüfe zuerst, zu welchem Loader sie gehören.
+
+Wenn du bereits BepInEx 5 oder den alten Mod-Loader hast, behalte deine Konfiguration und die BepInEx-Laufzeit. Kopiere bei geschlossenem Spiel diese Dateien aus dem Paket in die entsprechenden Ordner.
+  BepInEx\patchers\Einsatzstaffel.Startup.dll
+  BepInEx\plugins\Einsatzstaffel.ModLoader.dll
+  BepInEx\plugins\Einsatzstaffel.Spielstandschutz.dll  (1.0.2, falls noch nicht vorhanden)
+  Einsatzstaffel-Update.exe und Einsatzstaffel-BepInEx-Check.exe neben GR.exe
+
+In BepInEx\config\BepInEx.cfg benötigt dieser Spiel-Build den folgenden Abschnitt. Sichere die Datei vor Änderungen und prüfe die Verträglichkeit mit anderen Mods.
+
+[Preloader.Entrypoint]
+Assembly = ProjectAssembly.dll
+Type = GameManager
+Method = Awake
+
+Mod-Verwaltung
+
+Öffne im Hauptmenü oben rechts „Mod-Loader“. Die obere Zeile zeigt, welche BepInEx-Version geladen wurde und ob die geprüften Dateien und Starteinstellungen passen. Bei fehlendem Menü prüft Einsatzstaffel-BepInEx-Check.exe die Installation auch ohne Spielstart.
+
+Im Mod-Loader siehst du die Version, Änderungen und die benötigten Fahrzeuge. Bestätige die gewünschte Aktion. Du kannst einen Auftrag bis zum Beenden zurücknehmen. Beende das Spiel vollständig und starte es erneut. Kontrolliere danach den Status.
+
+Enthalten ist die RTH-Mod 1.9.5. Sie funktioniert auch offline und ergänzt Flugsteuerung, Forschung und Landeplätze für die vier Hubschrauber.
+
+Der Loader verwaltet die Gameplay-DLLs. Fahrzeuge und Skins installierst du lokal oder aus dem Workshop. Aktiviere die Modelle unter „Modding“. Vermeide doppelte Installationen. Für die animierten Helikoptertüren brauchst du die Fahrzeugmodelle 1.9.5. Probiere neue Mods zuerst mit einem neuen Spielstand aus.
+
+Updates
+
+Beim Start ruft der Loader den Katalog aus dem GitHub-Repository StevenDonovan98/Global-Rescue-ModLoader über HTTPS ab. „Updates prüfen“ wiederholt die Abfrage. Der Loader sendet keine Spielstände oder Liste deiner Mods. Fehlt der Online-Katalog, bleibt der letzte gültige Katalog oder die mitgelieferte Auswahl verfügbar. Neue, noch nicht gespeicherte Downloads benötigen Internet.
+
+Der Loader prüft die SHA-256-Prüfsummen aus dem Katalog. Es gibt keine digitale Signatur. Wer das Repository ändern kann, kann auch die Prüfsummen ändern. Installiere nur Updates, deren Quelle du vertraust.
+
+Eine neue Loader-Version kannst du mit „Jetzt aktualisieren“ vormerken oder mit „Später“ überspringen. Warte, bis die Vormerkung angezeigt wird. Beende das Spiel. Der Updatehelfer sichert die alten Dateien und wechselt die Version, sobald GR.exe geschlossen ist. Warte einige Sekunden vor dem Neustart. „Vorherige Loader-Version“ stellt die letzte Sicherung wieder her. Fehlt das Menü nach einem Update, starte bei geschlossenem Spiel Einsatzstaffel-Update.exe.
+
+Bei einer Mod aktualisiert „Aktualisieren“ die DLL beim nächsten Spielstart. „Zurück zu“ bietet eine zuvor gesicherte, bekannte ältere Version an. „Deaktivieren“ bewahrt die Datei zur späteren Aktivierung auf. „Deinstallieren“ archiviert die DLL. Bei unbekannten oder doppelten DLLs zuerst die Installation prüfen. Verwalte dieselben Mods nicht parallel mit dem alten Windows-Modmanager.
+
+Sicherheit und Wiederherstellung
+
+Bei einem unbekannten oder nicht freigegebenen Spiel-Build sind Installationen und Updates gesperrt. Bereits aktive Plugins bleiben installiert. Öffne bei Ladefehlern keine betroffenen Spielstände. Prüfe BepInEx\LogOutput.log.
+
+Nach einem Update muss die neue aktive Mod bis zum Hauptmenü erfolgreich registriert sein. Bleibt die Bestätigung aus, nimmt der Loader die Änderung beim nächsten Start zurück. Auch ein Abbruch vor dem Hauptmenü kann dies auslösen. Der Updatehelfer überwacht den ersten Loader-Start, sofern das Startmodul läuft. Bei einem Ausfall vor dessen Start verwende Einsatzstaffel-Update.exe. Fehler, die erst später im Spiel auftreten, erfordern gegebenenfalls ein manuelles Zurücksetzen.
+
+Vor Dateiänderungen werden Spielstände gesichert. Eine Sicherung wird nie automatisch über deine Spielstände geschrieben. Vor dem Abschalten einer Mod beende Einsätze, verkaufe betroffene Fahrzeuge, entferne Mod-Landeplätze und speichere separat. Der integrierte Abhängigkeitsschutz prüft Einsatzstaffel-Helikopter, Landeplätze und Flugforschung. Andere Mods können eigene Anforderungen haben.
+
+Sicherungen findest du unter %LOCALAPPDATA%\Einsatzstaffel\Spielstandsicherungen.
+Aufträge, archivierte DLLs und Update-Daten liegen unter BepInEx\Einsatzstaffel.
+
+Um den Loader zu entfernen, nimm offene Aufträge zurück und stelle zuerst den gewünschten Zustand der Mods her. Beende das Spiel. Entferne Einsatzstaffel.Startup.dll, Einsatzstaffel.ModLoader.dll, Einsatzstaffel-Update.exe und Einsatzstaffel-BepInEx-Check.exe. Aktive Mods, Spielstandschutz und BepInEx bleiben erhalten.
+
+ENGLISH
+
+The only included gameplay plugin is the RTH helicopter module 1.9.5. It is also available offline.
+
+Close the game and keep a separate copy of the Saves folder shown above. For a clean installation extract the package next to GR.exe. For an existing BepInEx 5 or 1.x loader installation, keep your runtime and configuration. Copy both loader DLLs, the save guard if missing and both utilities listed above. Check the three Preloader.Entrypoint values.
+
+Open Mod-Loader at the top right of the main menu. The top line shows BepInEx status. If the button is missing, run Einsatzstaffel-BepInEx-Check.exe. Select a module, confirm the action, quit and restart. You can cancel a pending request before quitting. Enable local or Workshop vehicles separately in Modding. Avoid duplicates. Test new mods in a fresh save.
+
+The loader checks GitHub over HTTPS at launch. Check for updates repeats the request. The last valid catalog or bundled selection works offline. Uncached downloads require internet. Packages are checked against SHA-256 hashes from the same repository. They are not digitally signed. Only install updates if you trust the repository. Unsupported builds block new installations and updates.
+
+Choose Update now or Later. Wait for confirmation, then quit. Allow the helper to finish before restarting. You can restore a backed-up version of the loader or an individual mod. If the game cannot open the menu after a loader update, run Einsatzstaffel-Update.exe with the game closed. If an updated plugin does not register by the main menu, the next startup reverts it. Failures after that point can require manual recovery.
+
+Keep independent backups. Finish missions and remove mod vehicles and helipads before disabling mods. The save guard checks helicopter dependencies only. Restore the required versions if loading is blocked. Save archives are under %LOCALAPPDATA%\Einsatzstaffel\Spielstandsicherungen. Check BepInEx\LogOutput.log for errors.
