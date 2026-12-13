@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<catalog schema="2" sequence="6" build="27320811">
-  <loader version="2.0.0" notes="Online-Katalog, Offline-Modus, Updatehelfer und Wiederherstellung." enNotes="Online catalog, offline mode, updater and recovery." hash="EB3547EC96EBE48FF88BA19D219FC197B2F7D863C372DDAFAFD88F91A7284E5B" />
+<catalog schema="2" sequence="7" build="27320811">
+  <loader version="2.0.1" notes="Ein Klick auf „Installieren“ genügt. Die Mod wird beim nächsten Spielstart installiert. Bis dahin kannst du den Auftrag zurücknehmen." enNotes="Click Install once. The mod will be installed on the next launch. You can cancel the request before quitting." hash="D708019C78A46D035317F5F45AE0DA3F1134C1ED913675D1340066D78784E4F6" />
   <mod id="local.globalrescue.luftrettung" file="Luftrettung.dll" version="1.9.5" name="Einsatzstaffel - Helikopter" en="Einsatzstaffel - Helikopter" ready="GameplayReady" cover="ADAC.png" description="Flugsteuerung, Landeplätze und Forschung für vier Hubschrauber." enDescription="Flight controls, helipads and research for four helicopters." notes="Dunkle Scheiben und animierte Schiebetüren mit den Fahrzeugmodellen 1.9.5." enNotes="Dark windows and animated sliding doors with the 1.9.5 aircraft models." hash="0637EB087652B380E5802D135A7B30B5248B1F11B6CB1127D5287DFE2D4407F3">
     <old version="1.9.4" hash="CA77566FED12BA723A3D59D1BDA14C3278D2F631FAD45E60BF831809CAE2782B" />
     <old version="1.9.3" hash="75E02AC789BD24A7FA84643217313B8337D1CE1997C95BFA392D3C428198BB40" />
