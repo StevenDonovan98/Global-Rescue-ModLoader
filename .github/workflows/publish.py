@@ -78,8 +78,15 @@ def prepare(base, bundle, output):
         check(("Rescue " + v + " |") in guide.decode("utf-8-sig"), "Wrong guide version")
     files = {CAT: raw, "Anleitung.txt": guide, "docs/assets/Anleitung.txt": guide}
     files.update({"updates/v2/" + name: blob for name, blob in bins.items()})
+    builds = cat.attrib["build"].split(",")
+    check(all(re.fullmatch(r"[0-9]+", num) for num in builds), "Invalid Steam build")
+    build_label = ", ".join(builds)
     for name in ("README.md", "docs/index.html"):
         text = (base / name).read_bytes().decode("utf-8")
+        text = re.sub(r"(Steam(?:-Builds?| builds?)? )\d+(?:, *\d+)*",
+                      lambda match: ("Steam " if match[1] == "Steam " else
+                                     ("Steam-Builds " if "-" in match[1] else "Steam builds ")) + build_label, text)
+        check(build_label in text, "Missing Steam build label")
         text = re.sub(r"(?<=Version )" + VERSION + r"\b|(?<=Mod-Loader )" + VERSION + r"\b|(?<=&nbsp; v)" + VERSION, v, text)
         text = re.sub(r"(?<=Helikopter )" + VERSION + r"|(?<=Helikopter\*\* \()" + VERSION + r"|(?<=Helikopter“ )" + VERSION + r"|(?<=Helikopter</strong> <small>)" + VERSION, helis, text)
         text = re.sub(re.escape(ROOT) + r"download/loader-v" + VERSION + r"/", ROOT + "download/loader-v" + v + "/", text)
