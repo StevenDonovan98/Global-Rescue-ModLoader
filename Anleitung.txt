@@ -1,5 +1,5 @@
-Inoffizieller Mod-Loader für Global Rescue 2.0.1 | Unofficial community project
-Windows x64 · Steam-Build 27320811 · BepInEx 5.4.23.6
+Inoffizieller Mod-Loader für Global Rescue 2.0.2 | Unofficial community project
+Windows x64 · Steam-Builds 27439696, 27320811 · BepInEx 5.4.23.6
 
 DEUTSCH
 

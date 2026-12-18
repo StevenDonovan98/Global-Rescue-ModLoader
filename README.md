@@ -1,12 +1,12 @@
 # <img src="docs/assets/Community-ModLoader.png" width="38" alt=""> Inoffizieller Mod-Loader für Global Rescue
 
-**Unabhängiges Community-Projekt** · Windows x64 · Steam-Build 27320811 · Version 2.0.1 · [English](#english)
+**Unabhängiges Community-Projekt** · Windows x64 · Steam-Builds 27439696, 27320811 · Version 2.0.2 · [English](#english)
 
 Verwalte die Mod **Einsatzstaffel - Helikopter** (1.9.5) direkt im Hauptmenü. Sie enthält Flugsteuerung, Landeplätze und Forschung für vier Hubschrauber. Die Fahrzeugmodelle bekommst du separat im [Steam Workshop](#steam-workshop).
 
 ## Installation
 
-**[Setup für Windows herunterladen](https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/latest/download/GR-ModLoader-Inoffiziell-Setup.exe)** · [Manuelle ZIP](https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/download/loader-v2.0.1/GR-ModLoader-Inoffiziell-2.0.1.zip) · [SHA-256](https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/latest/download/SHA256.txt)
+**[Setup für Windows herunterladen](https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/latest/download/GR-ModLoader-Inoffiziell-Setup.exe)** · [Manuelle ZIP](https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/download/loader-v2.0.2/GR-ModLoader-Inoffiziell-2.0.2.zip) · [SHA-256](https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/latest/download/SHA256.txt)
 
 > **BepInEx 5 wird benötigt und ist enthalten.** Der Setup-Assistent bringt BepInEx 5.4.23.6 mit und richtet es für Global Rescue ein. Ein separater Download entfällt.
 
@@ -38,9 +38,9 @@ Das Setup und die Helikopter-Mod funktionieren offline. Der Loader prüft beim S
 
 ## English
 
-**Unofficial community mod loader for Global Rescue** · Windows x64 · Steam build 27320811
+**Unofficial community mod loader for Global Rescue** · Windows x64 · Steam builds 27439696, 27320811
 
-**[Windows setup](https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/latest/download/GR-ModLoader-Inoffiziell-Setup.exe)** · [Manual ZIP](https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/download/loader-v2.0.1/GR-ModLoader-Inoffiziell-2.0.1.zip) · [SHA-256](https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/latest/download/SHA256.txt) · [Full instructions](Anleitung.txt)
+**[Windows setup](https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/latest/download/GR-ModLoader-Inoffiziell-Setup.exe)** · [Manual ZIP](https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/download/loader-v2.0.2/GR-ModLoader-Inoffiziell-2.0.2.zip) · [SHA-256](https://github.com/StevenDonovan98/Global-Rescue-ModLoader/releases/latest/download/SHA256.txt) · [Full instructions](Anleitung.txt)
 
 **BepInEx 5 is required and included.** Setup automatically configures BepInEx 5.4.23.6 and the loader. No separate download is required.
 
